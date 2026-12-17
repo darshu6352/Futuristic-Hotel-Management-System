@@ -1,1 +1,6 @@
-
+Django
+gunicorn
+whitenoise
+Pillow
+google-generativeai
+requests
