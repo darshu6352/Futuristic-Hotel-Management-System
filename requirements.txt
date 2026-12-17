@@ -3,6 +3,7 @@ gunicorn
 whitenoise
 Pillow
 google-generativeai
+google-genai
 requests
 python-dotenv
 qrcode
